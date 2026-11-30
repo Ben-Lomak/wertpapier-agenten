@@ -2,32 +2,76 @@
  "name": "sustainable_revolut",
  "agent": "sustainable",
  "broker": "revolut",
- "cash": 10000,
+ "cash": 3146.111606795367,
  "start_capital": 10000,
  "start_date": "2026-11-27",
- "lots": {},
- "pos_peak": {},
+ "lots": {
+  "KO": [
+   {
+    "qty": 10.941898817887083,
+    "cost_per_share": 89.56397937056059,
+    "date": "2026-11-30"
+   }
+  ],
+  "SSE.L": [
+   {
+    "qty": 30.73202223677948,
+    "cost_per_share": 31.884660642424464,
+    "date": "2026-11-30"
+   }
+  ],
+  "ECL": [
+   {
+    "qty": 3.4042110116111517,
+    "cost_per_share": 287.73787528679674,
+    "date": "2026-11-30"
+   }
+  ],
+  "CSL.AX": [
+   {
+    "qty": 7.822299289461585,
+    "cost_per_share": 125.17558877739688,
+    "date": "2026-11-30"
+   }
+  ],
+  "AMGN": [
+   {
+    "qty": 2.212034455988081,
+    "cost_per_share": 442.4892768303921,
+    "date": "2026-11-30"
+   }
+  ],
+  "NG.L": [
+   {
+    "qty": 64.5643210588474,
+    "cost_per_share": 15.15453504694637,
+    "date": "2026-11-30"
+   }
+  ],
+  "TXN": [
+   {
+    "qty": 3.704081976700532,
+    "cost_per_share": 264.05547819915336,
+    "date": "2026-11-30"
+   }
+  ]
+ },
+ "pos_peak": {
+  "KO": 89.45216416535389,
+  "SSE.L": 31.76524243777119,
+  "ECL": 286.6602053419024,
+  "CSL.AX": 127.31394520325442,
+  "AMGN": 440.8320136212895,
+  "NG.L": 15.097776488718106,
+  "TXN": 263.0665063706921
+ },
  "pending": [
-  {
-   "side": "buy",
-   "ticker": "KO",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 1, Score 0.90)"
-  },
   {
    "side": "buy",
    "ticker": "IBE.MC",
    "amount": 0,
    "weight": 0.098,
    "reason": "Neu (Rang 2, Score 0.87)"
-  },
-  {
-   "side": "buy",
-   "ticker": "SSE.L",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 3, Score 0.78)"
   },
   {
    "side": "buy",
@@ -45,45 +89,110 @@
   },
   {
    "side": "buy",
-   "ticker": "ECL",
+   "ticker": "IBE.MC",
+   "amount": 0,
+   "weight": 0.098,
+   "reason": "Neu (Rang 2, Score 0.89)"
+  },
+  {
+   "side": "buy",
+   "ticker": "AI.PA",
+   "amount": 0,
+   "weight": 0.098,
+   "reason": "Neu (Rang 5, Score 0.71)"
+  },
+  {
+   "side": "buy",
+   "ticker": "ALV.DE",
    "amount": 0,
    "weight": 0.098,
    "reason": "Neu (Rang 6, Score 0.68)"
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-11-30",
+   "side": "KAUF",
+   "ticker": "KO",
+   "qty": 10.9419,
+   "price": 89.564,
+   "amount": 980.0,
+   "fee": 0.0,
+   "reason": "Neu (Rang 1, Score 0.90)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
+   "ticker": "SSE.L",
+   "qty": 30.732,
+   "price": 31.8049,
+   "amount": 979.88,
+   "fee": 2.45,
+   "reason": "Neu (Rang 3, Score 0.78)"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "KAUF",
+   "ticker": "ECL",
+   "qty": 3.4042,
+   "price": 287.0185,
+   "amount": 979.52,
+   "fee": 2.45,
+   "reason": "Neu (Rang 6, Score 0.68)"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "CSL.AX",
-   "amount": 0,
-   "weight": 0.098,
+   "qty": 7.8223,
+   "price": 124.8626,
+   "amount": 979.16,
+   "fee": 2.45,
    "reason": "Neu (Rang 7, Score 0.68)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "AMGN",
-   "amount": 0,
-   "weight": 0.098,
+   "qty": 2.212,
+   "price": 441.3831,
+   "amount": 978.8,
+   "fee": 2.45,
    "reason": "Neu (Rang 8, Score 0.65)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "NG.L",
-   "amount": 0,
-   "weight": 0.098,
+   "qty": 64.5643,
+   "price": 15.1166,
+   "amount": 978.44,
+   "fee": 2.45,
    "reason": "Neu (Rang 9, Score 0.62)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "TXN",
-   "amount": 0,
-   "weight": 0.098,
+   "qty": 3.7041,
+   "price": 263.3953,
+   "amount": 978.08,
+   "fee": 2.45,
    "reason": "Neu (Rang 10, Score 0.61)"
   }
  ],
- "trades": [],
  "equity_curve": [
   [
    "2026-11-27",
    10000
+  ],
+  [
+   "2026-11-30",
+   9917.45
+  ],
+  [
+   "2026-12-01",
+   9925.77
   ]
  ],
  "realized": [],
@@ -92,10 +201,10 @@
  "peak_equity": 10000,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-11-27",
- "month_key": null,
- "orders_this_month": 0,
- "fees_paid": 0.0,
+ "last_date": "2026-12-01",
+ "month_key": "2026-11",
+ "orders_this_month": 7,
+ "fees_paid": 14.684720983011584,
  "taxes_paid": 0.0,
  "kill_switch_events": [],
  "halted": false

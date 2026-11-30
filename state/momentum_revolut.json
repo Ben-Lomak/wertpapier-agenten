@@ -2,86 +2,184 @@
  "name": "momentum_revolut",
  "agent": "momentum",
  "broker": "revolut",
- "cash": 10000,
+ "cash": 213.10325151001257,
  "start_capital": 10000,
  "start_date": "2026-11-27",
- "lots": {},
- "pos_peak": {},
- "pending": [
+ "lots": {
+  "PANW": [
+   {
+    "qty": 3.5149303697445218,
+    "cost_per_share": 348.5133049987097,
+    "date": "2026-11-30"
+   }
+  ],
+  "AMD": [
+   {
+    "qty": 3.0568102027489035,
+    "cost_per_share": 400.68325306997855,
+    "date": "2026-11-30"
+   }
+  ],
+  "TXN": [
+   {
+    "qty": 4.636338994073304,
+    "cost_per_share": 264.05547819915336,
+    "date": "2026-11-30"
+   }
+  ],
+  "MRK": [
+   {
+    "qty": 9.4815974948089,
+    "cost_per_share": 129.05937240886433,
+    "date": "2026-11-30"
+   }
+  ],
+  "LLY": [
+   {
+    "qty": 0.9413437729300098,
+    "cost_per_share": 1299.3420968301773,
+    "date": "2026-11-30"
+   }
+  ],
+  "XOM": [
+   {
+    "qty": 8.179387478529543,
+    "cost_per_share": 149.46918974001196,
+    "date": "2026-11-30"
+   }
+  ],
+  "CSL.AX": [
+   {
+    "qty": 9.762330783631823,
+    "cost_per_share": 125.17558877739687,
+    "date": "2026-11-30"
+   }
+  ],
+  "ABBV": [
+   {
+    "qty": 4.514136273661676,
+    "cost_per_share": 270.58218265400893,
+    "date": "2026-11-30"
+   }
+  ]
+ },
+ "pos_peak": {
+  "PANW": 370.9968676157937,
+  "AMD": 399.1825667288925,
+  "TXN": 263.0665063706921,
+  "MRK": 130.55975139745325,
+  "LLY": 1294.475647029315,
+  "XOM": 148.90938004061118,
+  "CSL.AX": 127.31394520325442,
+  "ABBV": 269.5687662395745
+ },
+ "pending": [],
+ "trades": [
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "PANW",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 3.5149,
+   "price": 348.5133,
+   "amount": 1225.0,
+   "fee": 0.0,
    "reason": "Neu (Rang 1, Score 1.00)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "AMD",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 3.0568,
+   "price": 399.6815,
+   "amount": 1224.81,
+   "fee": 3.06,
    "reason": "Neu (Rang 2, Score 0.91)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "TXN",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 4.6363,
+   "price": 263.3953,
+   "amount": 1224.25,
+   "fee": 3.06,
    "reason": "Neu (Rang 3, Score 0.58)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "MRK",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 9.4816,
+   "price": 128.7367,
+   "amount": 1223.69,
+   "fee": 3.06,
    "reason": "Neu (Rang 4, Score 0.55)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "LLY",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 0.9413,
+   "price": 1296.0937,
+   "amount": 1223.13,
+   "fee": 3.06,
    "reason": "Neu (Rang 5, Score 0.47)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "XOM",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 8.1794,
+   "price": 149.0955,
+   "amount": 1222.57,
+   "fee": 3.06,
    "reason": "Neu (Rang 6, Score 0.45)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "CSL.AX",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 9.7623,
+   "price": 124.8626,
+   "amount": 1222.01,
+   "fee": 3.06,
    "reason": "Neu (Rang 7, Score 0.44)"
   },
   {
-   "side": "buy",
+   "date": "2026-11-30",
+   "side": "KAUF",
    "ticker": "ABBV",
-   "amount": 0,
-   "weight": 0.1225,
+   "qty": 4.5141,
+   "price": 269.9057,
+   "amount": 1221.44,
+   "fee": 3.05,
    "reason": "Neu (Rang 8, Score 0.43)"
   }
  ],
- "trades": [],
  "equity_curve": [
   [
    "2026-11-27",
    10000
+  ],
+  [
+   "2026-11-30",
+   10025.08
+  ],
+  [
+   "2026-12-01",
+   10035.46
   ]
  ],
  "realized": [],
  "tax_history": [],
  "loss_carry": [],
- "peak_equity": 10000,
+ "peak_equity": 10035.464360416847,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-11-27",
- "month_key": null,
- "orders_this_month": 0,
- "fees_paid": 0.0,
+ "last_date": "2026-12-01",
+ "month_key": "2026-11",
+ "orders_this_month": 8,
+ "fees_paid": 21.404741871224967,
  "taxes_paid": 0.0,
  "kill_switch_events": [],
  "halted": false

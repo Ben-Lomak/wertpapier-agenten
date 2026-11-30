@@ -7,11 +7,55 @@
  "start_date": "2026-11-27",
  "lots": {},
  "pos_peak": {},
- "pending": [],
+ "pending": [
+  {
+   "side": "buy",
+   "ticker": "IRDM",
+   "amount": 0,
+   "weight": 0.16333333333333333,
+   "reason": "Neu (Rang 1, Score 0.50)"
+  },
+  {
+   "side": "buy",
+   "ticker": "VSAT",
+   "amount": 0,
+   "weight": 0.16333333333333333,
+   "reason": "Neu (Rang 2, Score 0.20)"
+  },
+  {
+   "side": "buy",
+   "ticker": "ANET",
+   "amount": 0,
+   "weight": 0.16333333333333333,
+   "reason": "Neu (Rang 3, Score 0.12)"
+  },
+  {
+   "side": "buy",
+   "ticker": "ISRG",
+   "amount": 0,
+   "weight": 0.16333333333333333,
+   "reason": "Neu (Rang 4, Score 0.07)"
+  },
+  {
+   "side": "buy",
+   "ticker": "TSLA",
+   "amount": 0,
+   "weight": 0.16333333333333333,
+   "reason": "Neu (Rang 5, Score 0.02)"
+  }
+ ],
  "trades": [],
  "equity_curve": [
   [
    "2026-11-27",
+   10000
+  ],
+  [
+   "2026-11-30",
+   10000
+  ],
+  [
+   "2026-12-01",
    10000
   ]
  ],
@@ -21,7 +65,7 @@
  "peak_equity": 10000,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-11-27",
+ "last_date": "2026-12-01",
  "month_key": null,
  "orders_this_month": 0,
  "fees_paid": 0.0,
