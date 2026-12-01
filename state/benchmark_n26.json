@@ -7,7 +7,15 @@
  "start_date": "2026-11-27",
  "lots": {},
  "pos_peak": {},
- "pending": [],
+ "pending": [
+  {
+   "side": "buy",
+   "ticker": "IWDA.AS",
+   "amount": 0,
+   "weight": 0.98,
+   "reason": "Neu (Rang 1, Score 1.00)"
+  }
+ ],
  "trades": [],
  "equity_curve": [
   [
@@ -17,6 +25,10 @@
   [
    "2026-11-30",
    10000
+  ],
+  [
+   "2026-12-01",
+   10000
   ]
  ],
  "realized": [],
@@ -25,7 +37,7 @@
  "peak_equity": 10000,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-11-30",
+ "last_date": "2026-12-01",
  "month_key": null,
  "orders_this_month": 0,
  "fees_paid": 0.0,

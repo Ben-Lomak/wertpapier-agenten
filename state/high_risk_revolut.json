@@ -2,49 +2,106 @@
  "name": "high_risk_revolut",
  "agent": "high_risk",
  "broker": "revolut",
- "cash": 10000,
+ "cash": 1840.656896700158,
  "start_capital": 10000,
  "start_date": "2026-11-27",
- "lots": {},
- "pos_peak": {},
- "pending": [
+ "lots": {
+  "IRDM": [
+   {
+    "qty": 38.90640717435196,
+    "cost_per_share": 41.9810887706451,
+    "date": "2026-12-01"
+   }
+  ],
+  "VSAT": [
+   {
+    "qty": 23.572678203842422,
+    "cost_per_share": 69.275127047923,
+    "date": "2026-12-01"
+   }
+  ],
+  "ANET": [
+   {
+    "qty": 9.418277308767589,
+    "cost_per_share": 173.2802358608372,
+    "date": "2026-12-01"
+   }
+  ],
+  "ISRG": [
+   {
+    "qty": 4.124437346652794,
+    "cost_per_share": 395.44859662524584,
+    "date": "2026-12-01"
+   }
+  ],
+  "TSLA": [
+   {
+    "qty": 4.2226599475780295,
+    "cost_per_share": 386.0138487831147,
+    "date": "2026-12-01"
+   }
+  ]
+ },
+ "pos_peak": {
+  "IRDM": 42.28775035341429,
+  "VSAT": 70.5900657657895,
+  "ANET": 180.19019922907393,
+  "ISRG": 393.96751573900906,
+  "TSLA": 390.8003055606775
+ },
+ "pending": [],
+ "trades": [
   {
-   "side": "buy",
+   "date": "2026-12-01",
+   "side": "KAUF",
    "ticker": "IRDM",
-   "amount": 0,
-   "weight": 0.16333333333333333,
+   "qty": 38.9064,
+   "price": 41.9811,
+   "amount": 1633.33,
+   "fee": 0.0,
    "reason": "Neu (Rang 1, Score 0.50)"
   },
   {
-   "side": "buy",
+   "date": "2026-12-01",
+   "side": "KAUF",
    "ticker": "VSAT",
-   "amount": 0,
-   "weight": 0.16333333333333333,
+   "qty": 23.5727,
+   "price": 69.1019,
+   "amount": 1633.0,
+   "fee": 4.08,
    "reason": "Neu (Rang 2, Score 0.20)"
   },
   {
-   "side": "buy",
+   "date": "2026-12-01",
+   "side": "KAUF",
    "ticker": "ANET",
-   "amount": 0,
-   "weight": 0.16333333333333333,
+   "qty": 9.4183,
+   "price": 172.847,
+   "amount": 1632.0,
+   "fee": 4.08,
    "reason": "Neu (Rang 3, Score 0.12)"
   },
   {
-   "side": "buy",
+   "date": "2026-12-01",
+   "side": "KAUF",
    "ticker": "ISRG",
-   "amount": 0,
-   "weight": 0.16333333333333333,
+   "qty": 4.1244,
+   "price": 394.46,
+   "amount": 1631.0,
+   "fee": 4.08,
    "reason": "Neu (Rang 4, Score 0.07)"
   },
   {
-   "side": "buy",
+   "date": "2026-12-01",
+   "side": "KAUF",
    "ticker": "TSLA",
-   "amount": 0,
-   "weight": 0.16333333333333333,
+   "qty": 4.2227,
+   "price": 385.0488,
+   "amount": 1630.01,
+   "fee": 4.08,
    "reason": "Neu (Rang 5, Score 0.02)"
   }
  ],
- "trades": [],
  "equity_curve": [
   [
    "2026-11-27",
@@ -53,18 +110,22 @@
   [
    "2026-11-30",
    10000
+  ],
+  [
+   "2026-12-01",
+   10078.78
   ]
  ],
  "realized": [],
  "tax_history": [],
  "loss_carry": [],
- "peak_equity": 10000,
+ "peak_equity": 10078.782634305913,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-11-30",
- "month_key": null,
- "orders_this_month": 0,
- "fees_paid": 0.0,
+ "last_date": "2026-12-01",
+ "month_key": "2026-12",
+ "orders_this_month": 5,
+ "fees_paid": 16.31502442491627,
  "taxes_paid": 0.0,
  "kill_switch_events": [],
  "halted": false

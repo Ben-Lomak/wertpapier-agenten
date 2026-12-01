@@ -58,35 +58,14 @@
  },
  "pos_peak": {
   "KO": 89.45216416535389,
-  "SSE.L": 31.76524243777119,
+  "SSE.L": 32.16100807753519,
   "ECL": 286.6602053419024,
   "CSL.AX": 127.31394520325442,
   "AMGN": 440.8320136212895,
   "NG.L": 15.097776488718106,
-  "TXN": 263.0665063706921
+  "TXN": 271.60649404244487
  },
  "pending": [
-  {
-   "side": "buy",
-   "ticker": "IBE.MC",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 2, Score 0.87)"
-  },
-  {
-   "side": "buy",
-   "ticker": "AI.PA",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 4, Score 0.70)"
-  },
-  {
-   "side": "buy",
-   "ticker": "ALV.DE",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 5, Score 0.69)"
-  },
   {
    "side": "buy",
    "ticker": "IBE.MC",
@@ -189,6 +168,10 @@
   [
    "2026-11-30",
    9925.75
+  ],
+  [
+   "2026-12-01",
+   9960.74
   ]
  ],
  "realized": [],
@@ -197,7 +180,7 @@
  "peak_equity": 10000,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-11-30",
+ "last_date": "2026-12-01",
  "month_key": "2026-11",
  "orders_this_month": 7,
  "fees_paid": 6.300000000000001,
