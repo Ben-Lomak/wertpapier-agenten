@@ -1,7 +1,7 @@
 # Varianten für den Vergleich (python -m bots.runner research).
 # Alle mit N26-Kosten, 10.000 € Start, PT-Steuern. Felder wie unter agents in config.yaml.
 
-etf_universe: &etfs [EUNL.DE, SXR8.DE, EXXT.DE, EXSA.DE, IS3N.DE, 4GLD.DE]
+etf_universe: &etfs [IWDA.AS, SXR8.DE, EXXT.DE, EXSA.DE, IS3N.DE, 4GLD.DE]
 
 long_hold_risk: &long_risk
   trailing_stop_pct: 0.25
@@ -113,7 +113,7 @@ variants:
 
   etf_trend_world:
     label: "MSCI World mit Trendfilter"
-    universe: [EUNL.DE]
+    universe: [IWDA.AS]
     strategy: trend_etf
     positions: 1
     rebalance: weekly
@@ -124,7 +124,7 @@ variants:
 
   buyhold_world:
     label: "MSCI World kaufen und halten"
-    universe: [EUNL.DE]
+    universe: [IWDA.AS]
     strategy: buyhold
     positions: 1
     rebalance: monthly

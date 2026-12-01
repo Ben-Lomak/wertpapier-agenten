@@ -71,7 +71,12 @@ def load_market(tickers: list[str], start: str, end: str | None = None) -> Marke
     idx = c.index.union(fx.index) if fx is not None else c.index
     idx = idx[idx.dayofweek < 5]
     o, c = o.reindex(idx), c.reindex(idx)
-    traded = c.notna() & o.notna()
+    o = o.where(o > 0)                       # Yahoo liefert für frische Tage teils 0 als Eröffnung
+    traded = c.notna()
+    # Letzter Tag unvollständig (z. B. Asien schon offen, Europa/USA noch nicht): verwerfen
+    while len(idx) > 1 and traded.iloc[-1].mean() < 0.5:
+        idx = idx[:-1]
+        o, c, traded = o.iloc[:-1], c.iloc[:-1], traded.iloc[:-1]
     if fx is not None:
         fx = fx.reindex(idx).ffill().bfill()
 

@@ -129,7 +129,10 @@ def step(p: Portfolio, md: MarketData, i: int, cfg: dict, universe: list[str], a
         for t, q in p.holdings().items():
             p.pending.append({"side": "sell", "ticker": t, "qty": q * share, "reason": "Steuerzahlung"})
 
-    if len(p.equity_curve) > 1 and not is_rebalance_day(dates, i, acfg["rebalance"]):
+    due = is_rebalance_day(dates, i, acfg["rebalance"])
+    if not p.holdings() and not any(o["side"] == "buy" for o in p.pending):
+        due = due or is_rebalance_day(dates, i, "weekly")   # im Cash: wöchentlich nach Einstieg suchen
+    if len(p.equity_curve) > 1 and not due:
         return
 
     # 4d. Marktfilter (optional, mit Puffer gegen Fehlsignale)
@@ -148,7 +151,8 @@ def step(p: Portfolio, md: MarketData, i: int, cfg: dict, universe: list[str], a
             if px < sma:
                 return          # Grauzone: halten, aber nichts Neues kaufen
 
-    # 5. Strategie
+    # 5. Strategie (alte, noch offene Kauforders werden durch die neue Auswahl ersetzt)
+    p.pending = [o for o in p.pending if o["side"] != "buy"]
     blocked = set(p.stopped_out) | {o["ticker"] for o in p.pending if o["side"] == "sell" and o.get("all")}
     p.stopped_out = []
     held = p.holdings()

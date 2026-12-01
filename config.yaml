@@ -100,7 +100,7 @@ agents:
       drift_threshold: 0.10
   benchmark:
     label: "MSCI World halten"
-    universe: [EUNL.DE]
+    universe: [IWDA.AS]
     strategy: buyhold
     positions: 1
     rebalance: monthly
