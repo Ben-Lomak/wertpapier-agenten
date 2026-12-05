@@ -24,6 +24,6 @@ jobs:
       - run: |
           git config user.name  "wertpapier-agent"
           git config user.email "actions@users.noreply.github.com"
-          git add -f reports/diagnose.txt
+          git add -f reports/diagnose.txt state
           git diff --cached --quiet || git commit -m "Diagnose $(date -u +%Y-%m-%d)"
           git pull --rebase -q && git push

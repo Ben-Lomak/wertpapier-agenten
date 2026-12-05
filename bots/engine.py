@@ -53,10 +53,19 @@ def step(p: Portfolio, md: MarketData, i: int, cfg: dict, universe: list[str], a
     still_pending = []
     for o in sorted(p.pending, key=lambda o: o["side"] != "sell"):
         t = o["ticker"]
-        if t not in traded.index or not bool(traded[t]):
+        if t not in traded.index:
             still_pending.append(o)
             continue
-        px = float(opens[t])
+        if bool(traded[t]):
+            px = float(opens[t])
+        else:
+            # Kein Kurs für heute (Feiertag oder Yahoo liefert den letzten Tag verspätet):
+            # zum letzten bekannten Schlusskurs ausführen, wenn er höchstens 3 Handelstage alt ist
+            recent = md.traded[t].iloc[max(0, i - 3):i]
+            if not recent.any():
+                still_pending.append(o)
+                continue
+            px = float(closes[t])
         if o["side"] == "sell":
             q = p.qty(t) if o.get("all") else o["qty"]
             p.sell(t, q, px, ccys[t], bcfg, ds, o["reason"], tcfg)

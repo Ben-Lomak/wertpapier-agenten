@@ -15,6 +15,7 @@ if sys.argv[1] == "REPLAY":
     md = load_market(runner.all_tickers(cfg, unis), start=(date.today() - timedelta(days=500)).strftime("%Y-%m-%d"))
     p = Portfolio.load("state", sys.argv[2])
     p.last_date = sys.argv[3]
+    p.equity_curve = [e for e in p.equity_curve if e[0] <= sys.argv[3]]
     lines = [f"Start pending: {p.pending}"]
     for i, d in enumerate(md.dates):
         if d.strftime("%Y-%m-%d") <= sys.argv[3]:
@@ -24,6 +25,9 @@ if sys.argv[1] == "REPLAY":
             lines.append(f"{d:%Y-%m-%d} vor Ausführung: traded={md.traded.iloc[i].get(t)} open={md.open.iloc[i].get(t)} cash={p.cash}")
         engine.step(p, md, i, cfg, unis[p.agent])
         lines.append(f"{d:%Y-%m-%d} danach: trades={p.trades[-1:]} pending={p.pending} cash={round(p.cash, 2)}")
+    if len(sys.argv) > 4 and sys.argv[4] == "SAVE":
+        p.save("state")
+        lines.append("Depot gespeichert.")
     txt = "\n".join(lines)
 elif sys.argv[1] == "MARKET":
     from bots import runner
