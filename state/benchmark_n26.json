@@ -2,21 +2,34 @@
  "name": "benchmark_n26",
  "agent": "benchmark",
  "broker": "n26",
- "cash": 10000,
+ "cash": 200.0,
  "start_capital": 10000,
  "start_date": "2026-11-27",
- "lots": {},
- "pos_peak": {},
- "pending": [
+ "lots": {
+  "IWDA.AS": [
+   {
+    "qty": 75.39378014825994,
+    "cost_per_share": 129.98419737979117,
+    "date": "2026-12-02"
+   }
+  ]
+ },
+ "pos_peak": {
+  "IWDA.AS": 130.92999267578125
+ },
+ "pending": [],
+ "trades": [
   {
-   "side": "buy",
+   "date": "2026-12-02",
+   "side": "KAUF",
    "ticker": "IWDA.AS",
-   "amount": 0,
-   "weight": 0.98,
+   "qty": 75.3938,
+   "price": 129.9723,
+   "amount": 9800.0,
+   "fee": 0.9,
    "reason": "Neu (Rang 1, Score 1.00)"
   }
  ],
- "trades": [],
  "equity_curve": [
   [
    "2026-11-27",
@@ -32,27 +45,27 @@
   ],
   [
    "2026-12-02",
-   10000
+   10040.4
   ],
   [
    "2026-12-03",
-   10000
+   10071.31
   ],
   [
    "2026-12-04",
-   10000
+   9974.8
   ]
  ],
  "realized": [],
  "tax_history": [],
  "loss_carry": [],
- "peak_equity": 10000,
+ "peak_equity": 10071.307082611134,
  "cooldown_left": 0,
  "stopped_out": [],
  "last_date": "2026-12-04",
- "month_key": null,
- "orders_this_month": 0,
- "fees_paid": 0.0,
+ "month_key": "2026-12",
+ "orders_this_month": 1,
+ "fees_paid": 0.9,
  "taxes_paid": 0.0,
  "kill_switch_events": [],
  "halted": false

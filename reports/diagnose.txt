@@ -3,3 +3,4 @@ Start pending: [{'side': 'buy', 'ticker': 'IWDA.AS', 'amount': 0, 'weight': 0.98
 2026-12-02 danach: trades=[{'date': '2026-12-02', 'side': 'KAUF', 'ticker': 'IWDA.AS', 'qty': 75.3938, 'price': 129.9723, 'amount': 9800.0, 'fee': 0.9, 'reason': 'Neu (Rang 1, Score 1.00)'}] pending=[] cash=200.0
 2026-12-03 danach: trades=[{'date': '2026-12-02', 'side': 'KAUF', 'ticker': 'IWDA.AS', 'qty': 75.3938, 'price': 129.9723, 'amount': 9800.0, 'fee': 0.9, 'reason': 'Neu (Rang 1, Score 1.00)'}] pending=[] cash=200.0
 2026-12-04 danach: trades=[{'date': '2026-12-02', 'side': 'KAUF', 'ticker': 'IWDA.AS', 'qty': 75.3938, 'price': 129.9723, 'amount': 9800.0, 'fee': 0.9, 'reason': 'Neu (Rang 1, Score 1.00)'}] pending=[] cash=200.0
+Depot gespeichert.
