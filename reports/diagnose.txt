@@ -1,36 +1,5 @@
-INDEX:
-[Timestamp('2026-11-25 00:00:00'), Timestamp('2026-11-26 00:00:00'), Timestamp('2026-11-27 00:00:00'), Timestamp('2026-11-30 00:00:00'), Timestamp('2026-12-01 00:00:00'), Timestamp('2026-12-02 00:00:00'), Timestamp('2026-12-03 00:00:00'), Timestamp('2026-12-04 00:00:00')]
-TRADED:
-Ticker      IWDA.AS   AAPL  ALV.DE
-Date                              
-2026-11-25     True   True    True
-2026-11-26     True  False    True
-2026-11-27     True   True    True
-2026-11-30     True   True    True
-2026-12-01     True   True    True
-2026-12-02     True   True    True
-2026-12-03     True   True    True
-2026-12-04     True   True    True
-OPEN EUR:
-Ticker      IWDA.AS     AAPL  ALV.DE
-Date                                
-2026-11-25   124.60  322.452   458.0
-2026-11-26   125.31  324.367   457.0
-2026-11-27   127.10  326.473   459.4
-2026-11-30   128.74  328.401   463.4
-2026-12-01   128.92  322.514   468.9
-2026-12-02   129.81  324.235   466.6
-2026-12-03   130.93  322.286   469.7
-2026-12-04   129.78  323.458   468.4
-CLOSE EUR:
-Ticker      IWDA.AS     AAPL  ALV.DE
-Date                                
-2026-11-25   122.34  324.367   453.5
-2026-11-26   125.82  324.367   459.4
-2026-11-27   127.23  326.773   463.4
-2026-11-30   128.65  323.783   466.8
-2026-12-01   129.99  322.698   465.6
-2026-12-02   130.52  323.204   470.0
-2026-12-03   130.93  319.851   464.2
-2026-12-04   129.65  319.861   467.5
-Spalte vorhanden: {'IWDA.AS': True, 'AAPL': True, 'ALV.DE': True}
+Start pending: [{'side': 'buy', 'ticker': 'IWDA.AS', 'amount': 0, 'weight': 0.98, 'reason': 'Neu (Rang 1, Score 1.00)'}]
+2026-12-02 vor Ausführung: traded=True open=129.80999755859375 cash=10000
+2026-12-02 danach: trades=[{'date': '2026-12-02', 'side': 'KAUF', 'ticker': 'IWDA.AS', 'qty': 75.3938, 'price': 129.9723, 'amount': 9800.0, 'fee': 0.9, 'reason': 'Neu (Rang 1, Score 1.00)'}] pending=[] cash=200.0
+2026-12-03 danach: trades=[{'date': '2026-12-02', 'side': 'KAUF', 'ticker': 'IWDA.AS', 'qty': 75.3938, 'price': 129.9723, 'amount': 9800.0, 'fee': 0.9, 'reason': 'Neu (Rang 1, Score 1.00)'}] pending=[] cash=200.0
+2026-12-04 danach: trades=[{'date': '2026-12-02', 'side': 'KAUF', 'ticker': 'IWDA.AS', 'qty': 75.3938, 'price': 129.9723, 'amount': 9800.0, 'fee': 0.9, 'reason': 'Neu (Rang 1, Score 1.00)'}] pending=[] cash=200.0
