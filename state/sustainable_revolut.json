@@ -2,7 +2,7 @@
  "name": "sustainable_revolut",
  "agent": "sustainable",
  "broker": "revolut",
- "cash": 3146.111606795367,
+ "cash": 208.68325318483153,
  "start_capital": 10000,
  "start_date": "2026-11-27",
  "lots": {
@@ -54,40 +54,42 @@
     "cost_per_share": 264.05547819915336,
     "date": "2026-11-30"
    }
+  ],
+  "IBE.MC": [
+   {
+    "qty": 41.06296524338311,
+    "cost_per_share": 23.849774694442747,
+    "date": "2026-12-07"
+   }
+  ],
+  "AI.PA": [
+   {
+    "qty": 5.021904543849148,
+    "cost_per_share": 194.99029523806465,
+    "date": "2026-12-07"
+   }
+  ],
+  "ALV.DE": [
+   {
+    "qty": 2.085983059189003,
+    "cost_per_share": 469.2575187969925,
+    "date": "2026-12-07"
+   }
   ]
  },
  "pos_peak": {
   "KO": 89.45216416535389,
-  "SSE.L": 33.239369321149816,
+  "SSE.L": 33.24126105751612,
   "ECL": 289.3289127532795,
   "CSL.AX": 127.31394520325442,
   "AMGN": 448.1722005191492,
   "NG.L": 15.378156430788186,
-  "TXN": 271.6960267103631
+  "TXN": 271.6960267103631,
+  "IBE.MC": 23.81999969482422,
+  "AI.PA": 194.25999450683594,
+  "ALV.DE": 467.5
  },
- "pending": [
-  {
-   "side": "buy",
-   "ticker": "IBE.MC",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 2, Score 0.89)"
-  },
-  {
-   "side": "buy",
-   "ticker": "AI.PA",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 5, Score 0.71)"
-  },
-  {
-   "side": "buy",
-   "ticker": "ALV.DE",
-   "amount": 0,
-   "weight": 0.098,
-   "reason": "Neu (Rang 6, Score 0.68)"
-  }
- ],
+ "pending": [],
  "trades": [
   {
    "date": "2026-11-30",
@@ -158,6 +160,36 @@
    "amount": 978.08,
    "fee": 2.45,
    "reason": "Neu (Rang 10, Score 0.61)"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "KAUF",
+   "ticker": "IBE.MC",
+   "qty": 41.063,
+   "price": 23.8498,
+   "amount": 979.34,
+   "fee": 0.0,
+   "reason": "Neu (Rang 2, Score 0.89)"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "KAUF",
+   "ticker": "AI.PA",
+   "qty": 5.0219,
+   "price": 194.5028,
+   "amount": 979.22,
+   "fee": 2.45,
+   "reason": "Neu (Rang 5, Score 0.71)"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "KAUF",
+   "ticker": "ALV.DE",
+   "qty": 2.086,
+   "price": 468.0844,
+   "amount": 978.86,
+   "fee": 2.45,
+   "reason": "Neu (Rang 6, Score 0.68)"
   }
  ],
  "equity_curve": [
@@ -184,6 +216,10 @@
   [
    "2026-12-04",
    10001.68
+  ],
+  [
+   "2026-12-07",
+   9967.75
   ]
  ],
  "realized": [],
@@ -192,10 +228,10 @@
  "peak_equity": 10001.679029543666,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-12-04",
- "month_key": "2026-11",
- "orders_this_month": 7,
- "fees_paid": 14.684720983011584,
+ "last_date": "2026-12-07",
+ "month_key": "2026-12",
+ "orders_this_month": 3,
+ "fees_paid": 19.57993569368687,
  "taxes_paid": 0.0,
  "kill_switch_events": [],
  "halted": false
