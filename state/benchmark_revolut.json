@@ -15,7 +15,7 @@
   ]
  },
  "pos_peak": {
-  "IWDA.AS": 132.05999755859375
+  "IWDA.AS": 132.3300018310547
  },
  "pending": [],
  "trades": [
@@ -110,15 +110,23 @@
   [
    "2026-12-24",
    10157.42
+  ],
+  [
+   "2026-12-25",
+   10157.42
+  ],
+  [
+   "2026-12-28",
+   10177.78
   ]
  ],
  "realized": [],
  "tax_history": [],
  "loss_carry": [],
- "peak_equity": 10157.41687896451,
+ "peak_equity": 10177.775391380825,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-12-24",
+ "last_date": "2026-12-28",
  "month_key": "2026-12",
  "orders_this_month": 1,
  "fees_paid": 0.0,
