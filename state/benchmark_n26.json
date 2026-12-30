@@ -118,6 +118,10 @@
   [
    "2026-12-28",
    10176.86
+  ],
+  [
+   "2026-12-29",
+   10176.86
   ]
  ],
  "realized": [],
@@ -126,7 +130,7 @@
  "peak_equity": 10176.859065069371,
  "cooldown_left": 0,
  "stopped_out": [],
- "last_date": "2026-12-28",
+ "last_date": "2026-12-29",
  "month_key": "2026-12",
  "orders_this_month": 1,
  "fees_paid": 0.9,
